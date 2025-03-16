@@ -10,9 +10,9 @@
 <li>If no match is found, return <code>-1</code>.</li>
 </ol>
 <h2>Implementation in C</h2>
-
+[Binary Search](https://github.com/paulsami/data-structure/blob/main/BinarySearch.c)
 <h2>Complexity Analysis</h2>
-https://github.com/paulsami/data-structure/blob/main/BinarySearch.c
+
 Case | Time Complexity
 -- | --
 Best Case (First element is the target) | O(1)
