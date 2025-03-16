@@ -10,7 +10,7 @@
 <li>If no match is found, return <code>-1</code>.</li>
 </ol>
 <h2>Implementation in C</h2>
-[Binary Search](https://github.com/paulsami/data-structure/blob/main/BinarySearch.c)
+`_https://github.com/paulsami/data-structure/blob/main/LinearSearch.c_`
 <h2>Complexity Analysis</h2>
 
 Case | Time Complexity
