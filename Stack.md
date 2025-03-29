@@ -142,3 +142,12 @@ Peek | O(1) | O(1)
 </ul>
 <h2>Conclusion</h2>
 <p>Stacks are a fundamental data structure used in many applications. While <strong>arrays</strong> offer simplicity and fast access, <strong>linked lists</strong> provide dynamic memory allocation without size constraints.</p></body></html>
+<h3 data-start="3396" data-end="3444" class=""><strong data-start="3400" data-end="3444">🔹 Why Use Linked List Instead of Array?</strong></h3>
+<div class="overflow-x-auto contain-inline-size">
+Feature | Stack (Array) | Stack (Linked List)
+-- | -- | --
+Size Limit | Fixed (MAX) | Dynamic (No limit)
+Memory Usage | Allocates full space | Uses memory as needed
+Insertion/Deletion | Can cause Overflow | No Overflow unless memory is full
+
+</div>
